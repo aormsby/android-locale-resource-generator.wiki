@@ -1,8 +1,8 @@
-Android supports only a subset of the locales found in Java's Locale API, which uses the [BCP-47 spec](https://cldr.unicode.org/development/development-process/design-proposals/bcp47-syntax-mapping) for its language tags. However, Android uses a slight variation of the spec as seen below.
+Android supports only a subset of the locales found in Java's Locale API, which uses the [BCP47 spec](https://cldr.unicode.org/development/development-process/design-proposals/bcp47-syntax-mapping) for its language tags. However, Android uses a slight variation of the spec as seen below.
 
 It is not always clear which language tags will compile with each formatting when adding them as `resourceConfigurations` and may require some experimentation.
 
-## Java Locale dash format (standard BCP-47)
+## Java Locale dash format (standard BCP47)
 
 `xx-Yyyy-ZZ`
 - xx = country code
