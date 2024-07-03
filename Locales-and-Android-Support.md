@@ -2,6 +2,9 @@ Android supports only a subset of the locales found in Java's Locale API, which 
 
 It is not always clear which language tags will compile with each formatting when adding them as `resourceConfigurations` and may require some experimentation.
 
+- [All Java locales](../docs/java_locales.txt)
+- [Known Android-supported locales](../docs/android_locales.txt)
+
 ## Java Locale dash format (standard BCP47)
 
 `xx-Yyyy-ZZ`
